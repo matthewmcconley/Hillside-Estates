@@ -11,7 +11,7 @@
   <meta property="og:title" content="Contact Us | Hillside Estates at Franklin">
   <meta property="og:description" content="Contact Hillside Estates at Franklin. Call 973-600-8960, email us, or visit 2 Skyview Dr, Franklin, NJ 07416.">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="assets/logo-transparent.png">
+  <meta property="og:image" content="https://hillsideestatesatfranklin.com/assets/entrance-sign.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -671,6 +671,7 @@
     .contact-card strong{font-size:14px;letter-spacing:.08em}
 
   </style>
+  <link rel="stylesheet" href="assets/site.css?v=20261130h">
 </head>
 <body>
   <header class="site-header" id="site-header">
@@ -684,8 +685,8 @@
         <div class="nav-dropdown">
           <a class="nav-dropdown-trigger" href="information.html">Information <span class="nav-caret" aria-hidden="true"></span></a>
           <div class="nav-dropdown-menu" aria-label="Information sections">
-            <a href="information.html">Application</a>
-            <a href="information.html">Credit Check</a>
+            <a href="information.html#application">Application</a>
+            <a href="information.html#credit-check">Credit Check</a>
             <a href="information.html#rules-regulations">Rules &amp; Regulations</a>
           </div>
         </div>
@@ -762,22 +763,11 @@
             </label>
           </div>
           <button class="primary-button" type="submit">Send Message</button>
-          <p class="form-note">In Webflow, this form can be connected to Webflow form handling. The local preview uses email as a fallback.</p>
+          <p class="form-note">Sending opens a message in your email app. Prefer to talk? Call <a href="tel:9736008960">973-600-8960</a>.</p>
         </form>
       </div>
     </section>
 
-    <section class="contact-band">
-      <div class="container contact-row">
-        <div>
-          <h2>Need help from Hillside Estates?</h2>
-          <p>Contact the office and we’ll help you get pointed in the right direction.</p>
-        </div>
-        <a class="contact-item" href="tel:9736008960">973-600-8960</a>
-        <a class="contact-item" href="mailto:hillsideestetes@ymail.com">hillsideestetes@ymail.com</a>
-        <a class="outline-button" href="contact.html">Contact Us</a>
-      </div>
-    </section>
   </main>
 
   <footer class="footer">
@@ -814,7 +804,7 @@
         </div>
       </div>
       <div class="footer-bottom">
-        <span>&copy; 2024 Hillside Estates at Franklin. All rights reserved.</span>
+        <span>&copy; 2026 Hillside Estates at Franklin. All rights reserved.</span>
       </div>
     </div>
   </footer>
@@ -830,5 +820,15 @@
     });
   </script>
   <script>(function(){var h=document.querySelector('.site-header');function s(){h&&h.classList.toggle('scrolled',window.scrollY>10);}window.addEventListener('scroll',s,{passive:true});s();})();</script>
+  <script>
+    (function () {
+      var homes = { "3-sunrise-circle": "3 Sunrise Circle" };
+      var key = new URLSearchParams(window.location.search).get("home");
+      var message = document.querySelector('.contact-form textarea[name="message"]');
+      if (message && !message.value && Object.prototype.hasOwnProperty.call(homes, key)) {
+        message.value = "I'd like more information about " + homes[key] + ".";
+      }
+    }());
+  </script>
 </body>
 </html>

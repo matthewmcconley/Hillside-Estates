@@ -11,7 +11,7 @@
   <meta property="og:title" content="Hillside Estates at Franklin | Mobile Home Community in Franklin, NJ">
   <meta property="og:description" content="Hillside Estates at Franklin is a quiet, well-maintained mobile home community in Franklin, NJ. View homes for sale, resident resources, and contact us.">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="assets/logo-transparent.png">
+  <meta property="og:image" content="https://hillsideestatesatfranklin.com/assets/entrance-sign.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -1101,7 +1101,11 @@
     .home-spotlight-copy h2{font-size:clamp(30px,3vw,42px)}
     .home-spotlight-price{margin-top:10px;font-size:clamp(27px,2.6vw,34px)}
     .home-spotlight-specs{margin:15px 0 18px}
+    .home-spotlight-media.home-spotlight-plan{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:0;padding:20px;background:#fff}
+    .home-spotlight-plan img{display:block;width:auto;height:auto;max-width:100%;max-height:440px}
+    .home-spotlight-plan .plan-caption{margin:0;color:var(--muted);font-size:12px;text-align:center}
   </style>
+  <link rel="stylesheet" href="assets/site.css?v=20261130h">
 </head>
 <body>
   <header class="site-header" id="site-header">
@@ -1115,8 +1119,8 @@
         <div class="nav-dropdown">
           <a class="nav-dropdown-trigger" href="information.html">Information <span class="nav-caret" aria-hidden="true"></span></a>
           <div class="nav-dropdown-menu" aria-label="Information sections">
-            <a href="information.html">Application</a>
-            <a href="information.html">Credit Check</a>
+            <a href="information.html#application">Application</a>
+            <a href="information.html#credit-check">Credit Check</a>
             <a href="information.html#rules-regulations">Rules &amp; Regulations</a>
           </div>
         </div>
@@ -1138,9 +1142,9 @@
       <div class="hero-content">
         <p class="eyebrow">Mobile Home Community &middot; Franklin, NJ</p>
         <h1>Hillside Estates<br><em>at Franklin</em></h1>
-        <p>A quiet, beautifully maintained community tucked into the hills of Northern New Jersey &mdash; comfortable homes, friendly neighbors, and easy access to everything nearby.</p>
+        <p>A quiet, well-maintained community in the hills of Northern New Jersey, close to everything you need.</p>
         <div class="hero-actions">
-          <a class="primary-button" href="homes-for-sale.html">View Homes for Sale</a>
+          <a class="primary-button" href="homes-for-sale.html">View Homes</a>
           <a class="secondary-button" href="contact.html">Contact Us</a>
         </div>
       </div>
@@ -1150,26 +1154,28 @@
 
     <section class="home-spotlight" aria-labelledby="featured-home-heading">
       <div class="container">
+        <h2 class="spotlight-title" id="featured-home-heading">Home for Sale</h2>
         <article class="home-spotlight-card">
-          <div class="listing-carousel home-spotlight-media" data-carousel aria-label="Photos of 18 Cedar Drive">
-            <img class="carousel-image is-active" src="assets/listings/18-cedar-drive/00-exterior-thumbnail.jpg" alt="Exterior of 18 Cedar Drive">
-            <img class="carousel-image" src="assets/listings/18-cedar-drive/01-kitchen-gallery.jpg" alt="Kitchen at 18 Cedar Drive" loading="lazy">
-            <img class="carousel-image" src="assets/listings/18-cedar-drive/02-dining-room-gallery.jpg" alt="Dining room at 18 Cedar Drive" loading="lazy">
-            <img class="carousel-image" src="assets/listings/18-cedar-drive/03-living-room-gallery.jpg" alt="Living room at 18 Cedar Drive" loading="lazy">
-            <img class="carousel-image" src="assets/listings/18-cedar-drive/04-open-living-kitchen-gallery.jpg" alt="Open living and kitchen view at 18 Cedar Drive" loading="lazy">
-            <img class="carousel-image" src="assets/listings/18-cedar-drive/05-bathroom-vanity-gallery.jpg" alt="Bathroom vanity at 18 Cedar Drive" loading="lazy">
-            <img class="carousel-image" src="assets/listings/18-cedar-drive/06-bathroom-gallery.jpg" alt="Bathroom at 18 Cedar Drive" loading="lazy">
-            <button class="carousel-arrow carousel-prev" type="button" aria-label="Previous photo">&#8592;</button>
-            <button class="carousel-arrow carousel-next" type="button" aria-label="Next photo">&#8594;</button>
-            <span class="carousel-count" aria-live="polite">1 / 7</span>
+          <div class="home-spotlight-media home-spotlight-plan">
+            <a href="assets/listings/2000-marlette-24x40/floor-plan.jpg" target="_blank" rel="noopener" aria-label="Open full-size floor plan"><img src="assets/listings/2000-marlette-24x40/floor-plan.jpg" width="1066" height="1452" alt="Illustrated floor plan: two bedrooms, one full bath, one half bath, living and dining area, and kitchen with breakfast bar"></a>
+            <p class="plan-caption">Illustrative floor plan. Layout and room sizes are approximate.</p>
           </div>
-                    <div class="home-spotlight-copy">
-            <p class="eyebrow">Featured Home</p>
-            <h2 id="featured-home-heading">18 Cedar Drive</h2>
-            <p class="home-spotlight-price">$149,900</p>
-            <p class="home-spotlight-address">Franklin, NJ 07416</p>
-            <ul class="home-spotlight-specs" aria-label="Home details"><li>Champion</li><li>2016</li><li>Approx. 24 ft &times; 40 ft</li></ul>
-            <div class="home-spotlight-actions"><a class="primary-button" href="homes-for-sale.html#cedar-drive">View This Home</a><a class="secondary-button" href="contact.html?home=18-cedar-drive">Request Information</a></div>
+          <div class="home-spotlight-copy">
+            <div class="listing-head">
+              <div>
+                <h3>3 Sunrise Circle</h3>
+                <p class="listing-city">Franklin, NJ 07416</p>
+              </div>
+              <p class="listing-price">$149,000</p>
+            </div>
+            <ul class="home-facts" aria-label="Home details">
+              <li><strong>2</strong> Bedrooms</li>
+              <li><strong>1&frac12;</strong> Baths</li>
+              <li><strong>960</strong> Approx. sq. ft.</li>
+            </ul>
+            <p class="home-model">2000 Marlette double-wide</p>
+            <p class="listing-text">Open kitchen and dining area with a breakfast bar, a spacious living room, and plenty of closet space.</p>
+            <div class="home-spotlight-actions"><a class="primary-button" href="homes-for-sale.html#sunrise-circle">View This Home</a><a class="secondary-button" href="contact.html?home=3-sunrise-circle">Request Information</a></div>
           </div>
         </article>
       </div>
@@ -1207,29 +1213,26 @@
     <section class="homes">
       <div class="container">
         <div class="section-heading">
-          <h2>Home Gallery</h2>
-          <a class="view-all" href="gallery.html">View full gallery</a>
+          <h2>Around the Community</h2>
+          <a class="view-all" href="homes-for-sale.html#gallery">See more photos</a>
         </div>
         <div class="home-grid">
           <article class="home-card">
-            <div class="card-media one"><span class="badge">Featured Home</span></div>
+            <div class="card-media one"></div>
             <div class="card-body">
               <p class="address">A look at the well-kept homes and streetscapes throughout Hillside Estates.</p>
-              <a class="card-button" href="gallery.html">View Gallery</a>
             </div>
           </article>
           <article class="home-card">
             <div class="card-media two"></div>
             <div class="card-body">
               <p class="address">Homes with welcoming entries, green space, and room to enjoy the neighborhood.</p>
-              <a class="card-button" href="gallery.html">View Gallery</a>
             </div>
           </article>
           <article class="home-card">
-            <div class="card-media three"><span class="badge">Community View</span></div>
+            <div class="card-media three"></div>
             <div class="card-body">
               <p class="address">A snapshot of the residential feel and maintained grounds around the community.</p>
-              <a class="card-button" href="gallery.html">View Gallery</a>
             </div>
           </article>
         </div>
@@ -1278,8 +1281,8 @@
           <div class="rule"></div>
           <p>Hillside Estates at Franklin is tucked into the wooded hills of Sussex County. Quiet, tree-lined streets &mdash; Skyview, Woodbine, Zimmer, Cedar, Alpine Circle, and Sunrise &mdash; wind through an established community of more than 190 homes, just off Munsonhurst Road.</p>
         </div>
-        <a class="community-view-media" href="assets/community-aerial-full.jpg" target="_blank" rel="noopener" aria-label="Open full-size aerial view of the community">
-          <img src="assets/community-aerial.jpg" alt="Aerial view of Hillside Estates at Franklin showing tree-lined streets and homes surrounded by woods" loading="lazy">
+        <a class="community-view-media" href="assets/community-map.svg?v=3" target="_blank" rel="noopener" aria-label="Open full-size community street map">
+          <img src="assets/community-map.svg?v=3" width="1410" height="850" alt="Street map of Hillside Estates at Franklin showing Cedar Drive, Alpine Circle, Skyview Drive, Woodbine Avenue, Zimmer Drive and Sunrise Drive, entered from Munsonhurst Road" loading="lazy">
         </a>
       </div>
     </section>
@@ -1385,7 +1388,7 @@
         </div>
       </div>
       <div class="footer-bottom">
-        <span>&copy; 2024 Hillside Estates at Franklin. All rights reserved.</span>
+        <span>&copy; 2026 Hillside Estates at Franklin. All rights reserved.</span>
       </div>
     </div>
   </footer>

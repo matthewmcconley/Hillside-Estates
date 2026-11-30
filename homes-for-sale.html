@@ -11,7 +11,7 @@
   <meta property="og:title" content="Homes for Sale | Hillside Estates at Franklin">
   <meta property="og:description" content="Browse manufactured homes for sale at Hillside Estates at Franklin in Franklin, NJ. See pricing, photos and details, then request info.">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="assets/logo-transparent.png">
+  <meta property="og:image" content="https://hillsideestatesatfranklin.com/assets/entrance-sign.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -715,7 +715,7 @@
     .feature-home-plan{ display:block; overflow:hidden; border-radius:8px; background:#fff; }
     .feature-home-plan img{ display:block; width:100%; height:auto; border-radius:8px; }
     .plan-caption{ text-align:center; font-size:12px; color:var(--muted); margin:9px 0 0; }
-    .feature-home-info .badge{ display:inline-block; background:var(--green); color:#fff; font-size:11px; font-weight:700; letter-spacing:.05em; text-transform:uppercase; padding:5px 11px; border-radius:999px; }
+    .feature-home-info .badge{ position:static; display:inline-block; background:var(--green); color:#fff; font-size:11px; font-weight:700; letter-spacing:.05em; text-transform:uppercase; padding:5px 11px; border-radius:999px; }
     .feature-home-info h3{ font-family:var(--serif); font-weight:600; font-size:clamp(23px,2.2vw,30px); margin:12px 0 0; color:var(--green); line-height:1.12; }
     .spec-row{ list-style:none; display:flex; flex-wrap:wrap; gap:7px; padding:0; margin:14px 0 12px; }
     .spec-row li{ background:var(--sand); border:1px solid #e7e2d6; border-radius:999px; padding:5px 12px; font-size:12px; font-weight:600; color:var(--ink); }
@@ -784,7 +784,10 @@
     .carousel-count{position:absolute;right:12px;bottom:12px;padding:5px 9px;border-radius:999px;background:rgba(6,69,47,.9);color:#fff;font-size:12px;font-weight:800}
     @media(max-width:560px){.listing-carousel{height:150px}.home-spotlight-media.listing-carousel{height:160px}.carousel-arrow{width:38px;height:38px}}
 
+    .listing-plan{text-align:center}
+    .listing-plan img{display:block;width:auto;height:auto;max-width:100%;max-height:560px;margin:0 auto}
   </style>
+  <link rel="stylesheet" href="assets/site.css?v=20261130h">
 </head>
 <body>
   <header class="site-header" id="site-header">
@@ -798,8 +801,8 @@
         <div class="nav-dropdown">
           <a class="nav-dropdown-trigger" href="information.html">Information <span class="nav-caret" aria-hidden="true"></span></a>
           <div class="nav-dropdown-menu" aria-label="Information sections">
-            <a href="information.html">Application</a>
-            <a href="information.html">Credit Check</a>
+            <a href="information.html#application">Application</a>
+            <a href="information.html#credit-check">Credit Check</a>
             <a href="information.html#rules-regulations">Rules &amp; Regulations</a>
           </div>
         </div>
@@ -821,37 +824,35 @@
       <div class="container">
         <div class="page-hero-content">
           <h1>Homes for Sale</h1>
-          <p>Browse available homes at Hillside Estates at Franklin &mdash; explore floor plans and pricing below.</p>
+          <p>See the homes currently available in our community, with pricing and floor plans.</p>
         </div>
       </div>
     </section>
 
     <section class="listings" id="homes">
       <div class="container">
-        <article class="feature-home" id="cedar-drive" aria-labelledby="cedar-drive-title">
-          <div class="listing-carousel listing-photo-gallery" data-carousel aria-label="Photos of 18 Cedar Drive">
-            <img class="carousel-image is-active" src="assets/listings/18-cedar-drive/00-exterior-thumbnail.jpg" alt="Exterior of 18 Cedar Drive">
-            <img class="carousel-image" src="assets/listings/18-cedar-drive/01-kitchen-gallery.jpg" alt="Kitchen at 18 Cedar Drive" loading="lazy">
-            <img class="carousel-image" src="assets/listings/18-cedar-drive/02-dining-room-gallery.jpg" alt="Dining room at 18 Cedar Drive" loading="lazy">
-            <img class="carousel-image" src="assets/listings/18-cedar-drive/03-living-room-gallery.jpg" alt="Living room at 18 Cedar Drive" loading="lazy">
-            <img class="carousel-image" src="assets/listings/18-cedar-drive/04-open-living-kitchen-gallery.jpg" alt="Open living and kitchen view at 18 Cedar Drive" loading="lazy">
-            <img class="carousel-image" src="assets/listings/18-cedar-drive/05-bathroom-vanity-gallery.jpg" alt="Bathroom vanity at 18 Cedar Drive" loading="lazy">
-            <img class="carousel-image" src="assets/listings/18-cedar-drive/06-bathroom-gallery.jpg" alt="Bathroom at 18 Cedar Drive" loading="lazy">
-            <button class="carousel-arrow carousel-prev" type="button" aria-label="Previous photo">&#8592;</button>
-            <button class="carousel-arrow carousel-next" type="button" aria-label="Next photo">&#8594;</button>
-            <span class="carousel-count" aria-live="polite">1 / 7</span>
+        <article class="feature-home" id="sunrise-circle" aria-labelledby="sunrise-circle-title">
+          <div class="listing-plan">
+            <a href="assets/listings/2000-marlette-24x40/floor-plan.jpg" target="_blank" rel="noopener" aria-label="Open full-size floor plan"><img src="assets/listings/2000-marlette-24x40/floor-plan.jpg" width="1066" height="1452" alt="Illustrated floor plan: two bedrooms, one full bath, one half bath, living and dining area, and kitchen with breakfast bar"></a>
+            <p class="plan-caption">Illustrative floor plan. Layout and room sizes are approximate.</p>
           </div>
-                    <div class="feature-home-info">
+          <div class="feature-home-info">
             <span class="badge">For Sale</span>
-            <h3 id="cedar-drive-title">$149,900</h3>
-            <p class="listing-address">18 Cedar Drive<br>Franklin, NJ 07416</p>
-            <ul class="spec-row">
-              <li>Champion</li>
-              <li>2016</li>
-              <li>Approx. 24 ft &times; 40 ft</li>
+            <div class="listing-head">
+              <div>
+                <h2 id="sunrise-circle-title">3 Sunrise Circle</h2>
+                <p class="listing-city">Franklin, NJ 07416</p>
+              </div>
+              <p class="listing-price">$149,000</p>
+            </div>
+            <ul class="home-facts" aria-label="Home details">
+              <li><strong>2</strong> Bedrooms</li>
+              <li><strong>1&frac12;</strong> Baths</li>
+              <li><strong>960</strong> Approx. sq. ft.</li>
             </ul>
-            <p class="missing-details">Bedroom and bathroom counts and additional details are not yet available. Contact us for current information.</p>
-            <a class="btn-primary" href="contact.html?home=18-cedar-drive">Request Information</a>
+            <p class="home-model">2000 Marlette double-wide, approx. 24&nbsp;&times;&nbsp;40&nbsp;ft</p>
+            <p class="listing-text">Spacious living room, open kitchen and dining area with a breakfast bar, two comfortable bedrooms, and plenty of closet space.</p>
+            <a class="btn-primary" href="contact.html?home=3-sunrise-circle">Request Information</a>
           </div>
         </article>
 
@@ -859,7 +860,7 @@
       </div>
     </section>
 
-    <section class="section alt gallery-section" aria-labelledby="gallery-heading">
+    <section class="section alt gallery-section" id="gallery" aria-labelledby="gallery-heading">
       <div class="container">
         <div class="section-heading">
           <h2 id="gallery-heading">Homes in Our Community</h2>
@@ -869,26 +870,18 @@
           <figure class="gallery-item"><img src="assets/02-featured-gray-driveway-home.jpeg" alt="Manufactured home with gray driveway in Hillside Estates" loading="lazy"></figure>
           <figure class="gallery-item"><img src="assets/03-evergreen-flag-home.jpeg" alt="Home with evergreen landscaping in Hillside Estates" loading="lazy"></figure>
           <figure class="gallery-item"><img src="assets/05-centered-deck-home.jpeg" alt="Home with centered deck in Hillside Estates" loading="lazy"></figure>
+          <figure class="gallery-item"><img src="assets/04-stone-retaining-wall-home.jpeg" alt="Home with a stone retaining wall in Hillside Estates" loading="lazy"></figure>
+          <figure class="gallery-item"><img src="assets/mission-home.jpeg" alt="Home with flowering shrubs in Hillside Estates" loading="lazy"></figure>
           <figure class="gallery-item"><img src="assets/06-deck-landscaping-home.jpeg" alt="Home with deck and landscaping in Hillside Estates" loading="lazy"></figure>
         </div>
-      </div>
-    </section>
-
-    <section class="note-band">
-      <div class="container note-inner">
-        <div>
-          <h2>Do not see what you are looking for?</h2>
-          <p>New homes become available regularly. Contact us and we can let you know what is currently available or coming soon.</p>
-        </div>
-        <a class="primary-button" href="contact.html">Contact Us</a>
       </div>
     </section>
 
     <section class="contact-band">
       <div class="container contact-inner">
         <div>
-          <h2>Interested in living at Hillside Estates?</h2>
-          <p>Contact us today for more information or to schedule a visit.</p>
+          <h2>Don&rsquo;t see what you&rsquo;re looking for?</h2>
+          <p>New homes become available regularly. Contact us to ask what&rsquo;s available or coming soon.</p>
         </div>
         <a class="contact-item" href="tel:9736008960">973-600-8960</a>
         <a class="contact-item" href="mailto:hillsideestetes@ymail.com">hillsideestetes@ymail.com</a>
@@ -931,7 +924,7 @@
         </div>
       </div>
       <div class="footer-bottom">
-        <span>&copy; 2024 Hillside Estates at Franklin. All rights reserved.</span>
+        <span>&copy; 2026 Hillside Estates at Franklin. All rights reserved.</span>
       </div>
     </div>
   </footer>

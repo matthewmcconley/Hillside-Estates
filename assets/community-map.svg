@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="80 85 1410 850" role="img" aria-labelledby="t d">
+<title id="t">Hillside Estates at Franklin street map</title>
+<desc id="d">Simplified map of Cedar Drive, Alpine Circle, Skyview Drive, Woodbine Avenue, Zimmer Drive and Sunrise Drive, entered from Munsonhurst Road. Not to scale.</desc>
+<rect x="80" y="85" width="1410" height="850" fill="#cfdfcf"/>
+<path d="M160 400C230 380 290 340 340 300C430 215 540 140 660 140L860 125L1060 118L1290 145C1345 165 1335 250 1390 320L1450 345C1475 400 1465 490 1450 520L1380 535L860 590L680 575L520 630L440 745L210 850L250 700C150 690 110 560 130 470Z" fill="#f6f5f1"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M60 1000C120 965 165 930 205 897C285 820 400 750 540 752C700 757 800 773 940 774C1120 772 1350 758 1600 750" stroke="#9aa59d" stroke-width="32"/>
+<path d="M60 1000C120 965 165 930 205 897C285 820 400 750 540 752C700 757 800 773 940 774C1120 772 1350 758 1600 750" stroke="#fff" stroke-width="25"/>
+<path d="M203 905C200 860 205 825 218 797L303 628C325 590 335 555 350 520C365 490 382 472 402 452C435 415 470 390 510 368C550 345 580 328 612 323C690 322 820 338 900 337C930 336 950 333 976 330C1080 322 1190 310 1285 302C1308 301 1312 320 1311 345C1310 365 1303 380 1305 398C1310 420 1345 440 1365 455C1390 480 1390 485 1383 505" stroke="#a3ada6" stroke-width="20"/>
+<path d="M402 452C430 463 455 470 482 463C530 448 555 405 610 403C690 406 800 426 900 425C1020 422 1180 395 1303 391" stroke="#a3ada6" stroke-width="20"/>
+<path d="M303 628C345 620 370 615 405 597C480 558 550 505 605 490C670 478 770 499 890 500C1020 500 1110 475 1220 469C1280 464 1340 467 1365 455" stroke="#a3ada6" stroke-width="20"/>
+<path d="M283 408C245 412 220 415 203 432C180 460 163 510 167 545C170 570 175 585 182 600C190 622 200 642 216 644C245 643 275 635 303 628" stroke="#a3ada6" stroke-width="20"/>
+<path d="M182 600C215 568 235 550 245 520L283 408C300 385 350 355 385 325C430 285 485 245 550 215C590 198 615 187 645 191C700 205 750 222 820 227C880 230 930 229 972 232" stroke="#a3ada6" stroke-width="20"/>
+<path d="M976 330L978 253C975 238 972 225 974 213C980 195 1000 183 1040 183L1260 198" stroke="#a3ada6" stroke-width="20"/>
+<path d="M978 254C1050 252 1110 250 1150 243C1185 237 1197 228 1197 196" stroke="#a3ada6" stroke-width="20"/>
+<path d="M203 905C200 860 205 825 218 797L303 628C325 590 335 555 350 520C365 490 382 472 402 452C435 415 470 390 510 368C550 345 580 328 612 323C690 322 820 338 900 337C930 336 950 333 976 330C1080 322 1190 310 1285 302C1308 301 1312 320 1311 345C1310 365 1303 380 1305 398C1310 420 1345 440 1365 455C1390 480 1390 485 1383 505" stroke="#fff" stroke-width="14"/>
+<path d="M402 452C430 463 455 470 482 463C530 448 555 405 610 403C690 406 800 426 900 425C1020 422 1180 395 1303 391" stroke="#fff" stroke-width="14"/>
+<path d="M303 628C345 620 370 615 405 597C480 558 550 505 605 490C670 478 770 499 890 500C1020 500 1110 475 1220 469C1280 464 1340 467 1365 455" stroke="#fff" stroke-width="14"/>
+<path d="M283 408C245 412 220 415 203 432C180 460 163 510 167 545C170 570 175 585 182 600C190 622 200 642 216 644C245 643 275 635 303 628" stroke="#fff" stroke-width="14"/>
+<path d="M182 600C215 568 235 550 245 520L283 408C300 385 350 355 385 325C430 285 485 245 550 215C590 198 615 187 645 191C700 205 750 222 820 227C880 230 930 229 972 232" stroke="#fff" stroke-width="14"/>
+<path d="M976 330L978 253C975 238 972 225 974 213C980 195 1000 183 1040 183L1260 198" stroke="#fff" stroke-width="14"/>
+<path d="M978 254C1050 252 1110 250 1150 243C1185 237 1197 228 1197 196" stroke="#fff" stroke-width="14"/>
+</g>
+<g font-family="Inter, Arial, Helvetica, sans-serif" font-size="43" font-weight="700" fill="#004d35" text-anchor="middle" stroke="#fff" stroke-width="9" stroke-linejoin="round" paint-order="stroke">
+<text transform="translate(598 200) rotate(-19)" dy=".35em">Cedar Dr</text>
+<text transform="translate(1112 187) rotate(3)" dy=".35em">Alpine Cir</text>
+<text transform="translate(690 326) rotate(2)" dy=".35em">Skyview Dr</text>
+<text transform="translate(845 424) rotate(0)" dy=".35em">Woodbine Ave</text>
+<text transform="translate(1050 487) rotate(-7)" dy=".35em">Zimmer Dr</text>
+<text transform="translate(170 490) rotate(-72)" dy=".35em">Sunrise Dr</text>
+<text transform="translate(1130 769) rotate(-2)" dy=".35em">Munsonhurst Rd</text>
+<text x="330" y="728" text-anchor="start">Hillside Estates</text>
+</g>
+<path d="M288 775c-22-30-34-46-34-64a34 34 0 0 1 68 0c0 18-12 34-34 64Z" fill="#006747" stroke="#fff" stroke-width="5"/><circle cx="288" cy="711" r="12" fill="#fff"/>
+</svg>
